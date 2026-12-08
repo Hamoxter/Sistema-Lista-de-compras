@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Lista de Compras</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>🛒 Mi Lista de Compras</h1>
+        <p>Organiza tus compras de manera sencilla</p>
+
+        <div class="formulario">
+            <input type="text" id="producto" placeholder="Escribe un producto">
+            <button onclick="agregarProducto()">Agregar</button>
+        </div>
+
+        <h2>Mis productos</h2>
+
+        <ul id="lista"></ul>
+
+        <p id="contador">Productos pendientes: 0</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
